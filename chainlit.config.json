@@ -1,0 +1,9 @@
+{
+  "app": {
+    "name": "Sentiment Chatbot"
+  },
+  "ui": {
+    "title": "Sentiment Chatbot"
+  }
+}
+
